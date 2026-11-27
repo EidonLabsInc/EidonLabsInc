@@ -10,4 +10,4 @@ An Illinois company building AI companions and formal verification tooling.
 - **The Proof Lab** is our formal verification project, hunting Erdős Problem #7 in the open with machine checked proofs: [EidonLabsInc/proof-lab](https://github.com/EidonLabsInc/proof-lab).
 - **Managed IT services** for home and business in central Illinois.
 
-**[eidonlabsinc.com](https://eidonlabsinc.com)
+**[eidonlabsinc.com](https://eidonlabsinc.com)**
